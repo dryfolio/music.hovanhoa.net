@@ -13,7 +13,6 @@ const SPOTIFY_PROFILE_URL =
 const INSIGHT_URL = 'https://insight.hovanhoa.net'
 const GALLERY_URL = 'https://gallery.hovanhoa.net'
 const STATUS_URL = 'https://status.hovanhoa.net'
-const MOVIE_URL = 'https://movie.hovanhoa.net'
 const ROLE = 'Software Engineer'
 
 export {
@@ -30,7 +29,6 @@ export {
     GALLERY_URL,
     STATUS_URL,
     INFO_URL,
-    MOVIE_URL,
     BASE_URL,
     ROLE,
 }
